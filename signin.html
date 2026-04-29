@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BEC DEVELOPER CLUB | Sign In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="signin">
+  <div class="site-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">DP</span>
+      <span>
+        <strong>BEC DEVELOPER CLUB</strong>
+        <small>Secure Club Access</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="session-overview.html">Session Overview</a>
+      <a class="button ghost" href="admin.html">Admin Portal</a>
+    </nav>
+  </header>
+
+  <main class="signin-shell">
+    <section class="panel signin-hero">
+      <p class="eyebrow">Role-Based Access</p>
+      <h1>Sign in as an admin or student</h1>
+      <p class="hero-text">
+        One access page for club operations. Admins can manage attendance and sessions, while students can sign in to view the attendance dashboard and session activity.
+      </p>
+      <div class="signin-meta">
+        <span class="pill">Admin controls protected</span>
+        <span class="pill">Student access enabled</span>
+      </div>
+    </section>
+
+    <section class="panel section signin-panel">
+      <div class="auth-switch" id="auth-switch">
+        <button class="auth-tab active" data-role="admin" type="button">Admin Sign In</button>
+        <button class="auth-tab" data-role="student" type="button">Student Sign In</button>
+      </div>
+
+      <form id="admin-login-form" class="form-grid auth-form">
+        <label>
+          Admin email
+          <input type="email" name="email" placeholder="admin@becclub.dev" required>
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Enter password" required>
+        </label>
+        <button class="button primary" type="submit">Enter Admin Portal</button>
+      </form>
+
+      <form id="student-login-form" class="form-grid auth-form hidden">
+        <label>
+          Student email
+          <input type="email" name="email" placeholder="student@becclub.dev" required>
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Enter password" required>
+        </label>
+        <button class="button primary" type="submit">Open Student Dashboard</button>
+      </form>
+
+      <div class="signin-hint">
+        <strong>Demo credentials</strong>
+        <p><span>Admin:</span> `admin@becclub.dev` / `admin123`</p>
+        <p><span>Student:</span> `ishita@becclub.dev` / `student123`</p>
+      </div>
+
+      <p id="signin-message" class="signin-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

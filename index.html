@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BEC DEVELOPER CLUB | Attendance System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="site-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="#hero">
+      <span class="brand-mark">DP</span>
+      <span>
+        <strong>BEC DEVELOPER CLUB</strong>
+        <small>Attendance & Session Hub</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#attendance">Attendance</a>
+      <a href="#admins">Admins</a>
+      <a href="#calendar">Calendar</a>
+      <a href="session-overview.html">Session Overview</a>
+      <a href="signin.html">Sign In</a>
+      <a class="button ghost" href="admin.html">Admin Portal</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero panel" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Developer Club Operating System</p>
+        <h1>A 3D command center for attendance, sessions, and club operations.</h1>
+        <p class="hero-text">
+          Built for BEC Developer Club with a vivid product-style interface, layered motion, and a professional system for tracking students, managing admins, and planning learning sessions.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="signin.html">Sign In</a>
+          <a class="button secondary" href="session-overview.html">View Session Stories</a>
+        </div>
+        <div class="hero-rail">
+          <article class="rail-card tilt-card">
+            <span>Attendance Engine</span>
+            <strong>Live student tracking</strong>
+            <small>Persistent attendance visibility for every club member.</small>
+          </article>
+          <article class="rail-card tilt-card">
+            <span>Session Planner</span>
+            <strong>Date-based scheduling</strong>
+            <small>Create workshops and assign them on the calendar instantly.</small>
+          </article>
+          <article class="rail-card tilt-card">
+            <span>Admin Control</span>
+            <strong>Protected portal access</strong>
+            <small>Manage rosters, overviews, and operations from one portal.</small>
+          </article>
+        </div>
+      </div>
+      <div class="hero-scene">
+        <div class="scene-aura"></div>
+        <div class="scene-platform"></div>
+        <div class="orbit-shell">
+          <span class="orbit-ring ring-one"></span>
+          <span class="orbit-ring ring-two"></span>
+          <span class="orbit-ring ring-three"></span>
+          <span class="orbit-node node-one"></span>
+          <span class="orbit-node node-two"></span>
+          <span class="orbit-node node-three"></span>
+        </div>
+        <article class="scene-core tilt-card">
+          <p>Club Pulse</p>
+          <h2 id="metric-rate">0%</h2>
+          <span>Average attendance health</span>
+        </article>
+        <article class="floating-panel panel-a tilt-card">
+          <span>Total Students</span>
+          <strong id="metric-students">0</strong>
+          <small>Registered members</small>
+        </article>
+        <article class="floating-panel panel-b tilt-card">
+          <span>Upcoming Sessions</span>
+          <strong id="metric-upcoming">0</strong>
+          <small>Already scheduled</small>
+        </article>
+        <article class="floating-panel panel-c tilt-card">
+          <span>Latest Session</span>
+          <strong id="metric-latest">-</strong>
+          <small>Most recent public update</small>
+        </article>
+        <article class="scene-dock tilt-card">
+          <div class="dock-screen">
+            <span>System Map</span>
+            <strong>Students + Admins + Sessions</strong>
+          </div>
+          <div class="dock-bars">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-showcase panel">
+      <div class="showcase-copy">
+        <p class="eyebrow">Immersive Interface</p>
+        <h2>A landing page that feels engineered, not templated.</h2>
+        <p class="hero-text">
+          The front page now leans into depth, atmosphere, and dimensional layering so the attendance system feels like a modern developer platform instead of a plain school record page.
+        </p>
+      </div>
+      <div class="showcase-grid">
+        <article class="showcase-card tilt-card">
+          <strong>Floating data surfaces</strong>
+          <p>Raised cards and light-driven shadows create a product-grade first impression.</p>
+        </article>
+        <article class="showcase-card tilt-card">
+          <strong>Orbital 3D artifacts</strong>
+          <p>Animated rings, glowing nodes, and stacked interface modules add depth without hurting usability.</p>
+        </article>
+        <article class="showcase-card tilt-card">
+          <strong>Professional system framing</strong>
+          <p>The visuals stay clean and serious enough for a real admin and attendance workflow.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel section" id="attendance">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Student Attendance</p>
+          <h2>Club members and their current attendance status</h2>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Live club roster</span>
+          <span class="pill">Present / Absent / Late</span>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>Track</th>
+              <th>Attendance %</th>
+              <th>Last Status</th>
+            </tr>
+          </thead>
+          <tbody id="attendance-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel section" id="admins">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Admin Team</p>
+          <h2>People managing the club experience</h2>
+        </div>
+      </div>
+      <div class="admin-grid" id="admin-grid"></div>
+    </section>
+
+    <section class="panel section" id="calendar">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Session Calendar</p>
+          <h2>Assigned sessions on upcoming dates</h2>
+        </div>
+        <a class="button secondary" href="admin.html#scheduler">Assign New Session</a>
+      </div>
+      <div class="calendar-layout">
+        <div class="calendar-card">
+          <div class="calendar-head">
+            <h3 id="calendar-month">Month</h3>
+            <span>Scheduled learning events</span>
+          </div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+        </div>
+        <div class="session-list" id="upcoming-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for high-energy developer communities that need clarity, structure, and style.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

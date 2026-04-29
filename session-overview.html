@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPulse Club | Session Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="session">
+  <div class="site-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">DP</span>
+      <span>
+        <strong>BEC DEVELOPER CLUB</strong>
+        <small>Session Overview</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="index.html#calendar">Calendar</a>
+      <a href="signin.html">Sign In</a>
+      <a class="button ghost" href="admin.html">Admin Portal</a>
+    </nav>
+  </header>
+
+  <main class="two-column-page">
+    <section class="panel section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Session Storyboard</p>
+          <h1>Brief the session overview and attach visual highlights</h1>
+        </div>
+      </div>
+      <div class="feature-stack" id="session-overview-list"></div>
+    </section>
+
+    <aside class="panel section side-panel">
+      <p class="eyebrow">Upload Preview</p>
+      <h2>Session gallery</h2>
+      <p class="muted">Images uploaded from the admin portal appear here with their linked session overview.</p>
+      <div class="gallery-grid" id="session-gallery"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

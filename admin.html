@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPulse Club | Admin Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="admin">
+  <div class="site-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">DP</span>
+      <span>
+        <strong>BEC DEVELOPER CLUB</strong>
+        <small>Admin Portal</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Public Site</a>
+      <a href="signin.html">Sign In</a>
+      <a href="#scheduler">Schedule</a>
+      <a href="#students">Students</a>
+      <a href="#overview">Session Overview</a>
+    </nav>
+  </header>
+
+  <main class="admin-shell">
+    <section class="panel section admin-intro">
+      <div>
+        <p class="eyebrow">Administrative Control</p>
+        <h1>Manage attendance, assign sessions, and publish club updates</h1>
+        <p class="hero-text">Use this portal to control the student roster, update session records, and upload session media that will appear on the public overview page.</p>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Admin powers enabled</span>
+        <span class="pill">Persistent browser storage</span>
+      </div>
+    </section>
+
+    <section class="admin-grid-layout">
+      <section class="panel section" id="scheduler">
+        <p class="eyebrow">Assign Session</p>
+        <h2>Schedule a new session on a specific date</h2>
+        <form id="session-form" class="form-grid">
+          <label>
+            Session title
+            <input type="text" name="title" placeholder="Modern Web Development Sprint" required>
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            Mentor
+            <input type="text" name="mentor" placeholder="Aarav Sharma" required>
+          </label>
+          <label>
+            Track
+            <input type="text" name="track" placeholder="Frontend / AI / DSA" required>
+          </label>
+          <label class="full">
+            Summary
+            <textarea name="summary" rows="4" placeholder="Add a short summary for the planned session." required></textarea>
+          </label>
+          <button class="button primary" type="submit">Create Session</button>
+        </form>
+      </section>
+
+      <section class="panel section" id="students">
+        <p class="eyebrow">Student Attendance</p>
+        <h2>Add students and update their attendance</h2>
+        <form id="student-form" class="form-grid compact">
+          <label>
+            Student name
+            <input type="text" name="name" placeholder="Priya Verma" required>
+          </label>
+          <label>
+            Track
+            <input type="text" name="track" placeholder="Full Stack" required>
+          </label>
+          <label>
+            Attendance %
+            <input type="number" name="attendance" min="0" max="100" placeholder="92" required>
+          </label>
+          <label>
+            Status
+            <select name="status">
+              <option>Present</option>
+              <option>Late</option>
+              <option>Absent</option>
+            </select>
+          </label>
+          <button class="button secondary" type="submit">Add Student</button>
+        </form>
+        <div class="roster-list" id="admin-student-list"></div>
+      </section>
+
+      <section class="panel section" id="overview">
+        <p class="eyebrow">Session Overview</p>
+        <h2>Publish a session recap and upload images</h2>
+        <form id="overview-form" class="form-grid">
+          <label>
+            Session title
+            <input type="text" name="title" placeholder="React Performance Workshop" required>
+          </label>
+          <label>
+            Session date
+            <input type="date" name="date" required>
+          </label>
+          <label class="full">
+            Overview
+            <textarea name="overview" rows="5" placeholder="Brief the session goals, key takeaways, and achievements." required></textarea>
+          </label>
+          <label class="full">
+            Upload images
+            <input type="file" name="images" accept="image/*" multiple>
+          </label>
+          <button class="button primary" type="submit">Publish Overview</button>
+        </form>
+      </section>
+
+      <section class="panel section">
+        <p class="eyebrow">Admin Powers</p>
+        <h2>Quick actions</h2>
+        <div class="power-list">
+          <article>
+            <strong>Attendance control</strong>
+            <p>Update attendance percentages and latest status for club members.</p>
+          </article>
+          <article>
+            <strong>Session assignment</strong>
+            <p>Plan upcoming sessions and push them into the shared calendar.</p>
+          </article>
+          <article>
+            <strong>Overview publishing</strong>
+            <p>Create public-facing summaries with uploaded image previews for each session.</p>
+          </article>
+          <article>
+            <strong>Roster expansion</strong>
+            <p>Add new student members to keep the attendance system current.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
